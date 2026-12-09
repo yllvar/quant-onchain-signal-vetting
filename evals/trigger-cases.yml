@@ -1,0 +1,7 @@
+should:
+  - "Vet this whale-wallet signal idea before I test it"
+  - "Stablecoin inflows predict BTC? How to test honestly"
+  - "Size a Polymarket bet with p=0.6, q=0.5"
+should_not:
+  - "Backtest BTC above its 50-day MA"
+  - "What is an AMM impermanent loss conceptually?"
